@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Light Bulb Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>💡 Smart Light Bulb Simulator</h2>
+
+  <div id="bulb"></div>
+
+  <label>Input Energy (J)</label><br>
+  <input type="number" id="inputEnergy" value="100"><br>
+
+  <label>Heat Loss (%)</label><br>
+  <input type="range" id="heatSlider" min="0" max="90" value="60">
+  <span id="heatValue">60</span>%<br>
+
+  <h4>Material</h4>
+  <button onclick="setMaterial('old')">Old Filament</button>
+  <button onclick="setMaterial('improved')">Improved</button>
+  <button onclick="setMaterial('led')">LED</button>
+
+  <div id="results"></div>
+
+  <canvas id="sankey" width="360" height="220"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
